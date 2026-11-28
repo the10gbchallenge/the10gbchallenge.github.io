@@ -23,7 +23,7 @@
   font-size: 1.15em;
 }
 .orange {
-  color: #F28C28;
+  color: #F28C28 !important;
 }
 .action {
   display: inline-block;
