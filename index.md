@@ -117,12 +117,12 @@
     synchronise snapshot history to a separate cloud service.
   </p>
   <p>
-    <a href="/privacy/">Read our Privacy Policy</a>
+    <a href="/privacy">Read our Privacy Policy</a>
   </p>
 </div>
 
 <div class="footer-links">
   <strong>10GB Challenge</strong>
   <p>Encouraging thoughtful digital storage habits.</p>
-  <a href="/privacy/">Privacy Policy</a>
+  <a href="/privacy">Privacy Policy</a>
 </div>
