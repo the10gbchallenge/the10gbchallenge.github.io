@@ -56,6 +56,24 @@
   padding-top: 18px;
   margin-top: 30px;
   font-size: 0.95em;
+} .site-title a {
+  color: #176BCE !important;
+}
+
+.site-title a::after {
+  content: "challenge";
+  color: #F28C28;
+  font-size: inherit;
+}
+
+.site-title a {
+  font-size: 0;
+}
+
+.site-title a::before {
+  content: "the10gb";
+  color: #176BCE;
+  font-size: 36px;
 }
 </style>
 
