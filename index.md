@@ -1,8 +1,4 @@
 
----
-layout: default
-title: 10GB Challenge
----
 
 <style>
 .page-content {
